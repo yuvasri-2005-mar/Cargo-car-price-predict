@@ -239,7 +239,7 @@ Predicted Car Price (in Thousands)
 
 # 👩‍💻 Developed By
 
-**Your Name**
+**Yuvasri B**
 
 Machine Learning Project
 
